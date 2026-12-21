@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en-CA">
 <head>
@@ -9,22 +10,186 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/search.js" defer></script>
+
+  <style>
+    .contact-grid {
+      align-items: start;
+    }
+
+    .contact-grid .contact-card {
+      display: block;
+      align-self: start;
+      height: auto;
+      min-height: 0;
+      padding: 24px;
+      text-align: left;
+      box-sizing: border-box;
+    }
+
+    .contact-grid .contact-card h2 {
+      margin: 0 0 6px 0;
+      padding: 0;
+      line-height: 1.2;
+    }
+
+    .contact-grid .contact-card p {
+      margin: 0 0 14px 0;
+      padding: 0;
+      line-height: 1.5;
+    }
+
+    .contact-grid .contact-card .button {
+      display: inline-block;
+      margin: 2px 0 0 0;
+    }
+  </style>
 </head>
+
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html"><strong>SoS <span style="color:#927037">Searching</span></strong><span class="small">Dean Giustini · Health sciences librarian</span></a>
-    <nav class="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="search-services.html">Search services</a><a href="methods.html">Methods</a><a href="ai-tools.html">AI tools</a><a href="about-dean.html" aria-current="page">About Dean</a><a href="email.html">Email</a></nav>
-    <button class="search-toggle" id="search-toggle" aria-label="Search this website" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 4.5 4.5"/></svg></button>
+
+    <a class="brand" href="index.html">
+      <strong>SoS <span style="color:#927037">Searching</span></strong>
+      <span class="small">Dean Giustini · Health sciences librarian</span>
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="search-services.html">Search services</a>
+      <a href="methods.html">Methods</a>
+      <a href="ai-tools.html">AI tools</a>
+      <a href="about-dean.html" aria-current="page">About Dean</a>
+      <a href="email.html">Email</a>
+    </nav>
+
+    <button class="search-toggle"
+            id="search-toggle"
+            aria-label="Search this website"
+            aria-haspopup="dialog"
+            hidden>
+      <svg viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.8"
+           stroke-linecap="round"
+           aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="7"/>
+        <path d="m16 16 4.5 4.5"/>
+      </svg>
+    </button>
+
   </div>
 </header>
-<main id="main"><div class="page-header"><div class="container"><h1>About Dean</h1><p>Dean Giustini · Biomedical librarian, educator and information professional</p></div></div>
-<div class="container page-body"><div class="contact-grid"><article class="prose"><h2>Professional background</h2><p>I am a health sciences librarian, educator and information professional with more than 28 years of experience in health sciences librarianship, literature searching and research support.</p><p>My professional interests include systematic literature searching, evidence synthesis, biomedical information retrieval, search strategy evaluation, automated indexing and the evolving role of artificial intelligence in scholarly research.</p><p>Throughout my career, I have worked with researchers, clinicians, faculty members, graduate students and health professionals to identify, retrieve and critically evaluate published literature.</p><h2>Areas of expertise</h2><ul><li>Biomedical information retrieval</li><li>Systematic and scoping review searching</li><li>Evidence synthesis methodologies</li><li>Search strategy development and evaluation</li><li>Information literacy and professional education</li><li>Automated indexing and artificial intelligence</li></ul></article><aside class="contact-card"><h2>Dean Giustini</h2><p><strong>, </strong><br>Health sciences librarian</p><p><a href="https://wiki.ubc.ca/User:DeanGiustini">UBC Wiki profile and resources</a></p><a class="button secondary" href="email.html">Contact Dean</a></aside></div></div></main>
-<footer class="site-footer"><div class="container footer-inner">
-  <div><div class="footer-brand">SoS Searching</div><p>Dean Giustini · Health sciences librarian</p><p>Evidence synthesis · Information retrieval · Responsible use of AI</p></div>
-  <div class="footer-links"><a href="mailto:dean.giustini@gmail.com">dean.giustini@gmail.com</a><a href="https://wiki.ubc.ca/User:DeanGiustini">Dean’s UBC Wiki</a></div>
-</div></footer>
-<dialog id="site-search" aria-labelledby="search-heading"><div class="dialog-top"><h2 id="search-heading">Search this site</h2><button class="dialog-close" type="button" aria-label="Close search">×</button></div><label for="search-query" class="muted">Find a topic or page</label><input type="search" id="search-query" class="search-input" placeholder="e.g. scoping review" autocomplete="off"><p id="search-status" class="search-status" role="status"></p><ul class="search-results" id="search-results"></ul></dialog>
+
+<main id="main">
+
+  <div class="page-header">
+    <div class="container">
+      <h1>About Dean</h1>
+      <p>Dean Giustini · Biomedical librarian, educator and information professional</p>
+    </div>
+  </div>
+
+  <div class="container page-body">
+    <div class="contact-grid">
+
+      <article class="prose">
+
+        <h2>Professional background</h2>
+
+        <p>I am a health sciences librarian, educator and information professional with more than 28 years of experience in health sciences librarianship, literature searching and research support.</p>
+
+        <p>My professional interests include systematic literature searching, evidence synthesis, biomedical information retrieval, search strategy evaluation, automated indexing and the evolving role of artificial intelligence in scholarly research.</p>
+
+        <p>Throughout my career, I have worked with researchers, clinicians, faculty members, graduate students and health professionals to identify, retrieve and critically evaluate published literature.</p>
+
+        <h2>Areas of expertise</h2>
+
+        <ul>
+          <li>Biomedical information retrieval</li>
+          <li>Systematic and scoping review searching</li>
+          <li>Evidence synthesis methodologies</li>
+          <li>Search strategy development and evaluation</li>
+          <li>Information literacy and professional education</li>
+          <li>Automated indexing and artificial intelligence</li>
+        </ul>
+
+      </article>
+
+      <aside class="contact-card">
+
+        <h2>Dean Giustini</h2>
+
+        <p>Health sciences librarian</p>
+
+        <p>
+          <a href="https://wiki.ubc.ca/User:DeanGiustini">
+            UBC Wiki profile and resources
+          </a>
+        </p>
+
+        <a class="button secondary" href="email.html">
+          Contact Dean
+        </a>
+
+      </aside>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+
+    <div>
+      <div class="footer-brand">SoS Searching</div>
+      <p>Dean Giustini · Health sciences librarian</p>
+      <p>Evidence synthesis · Information retrieval · Responsible use of AI</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="mailto:dean.giustini@gmail.com">
+        dean.giustini@gmail.com
+      </a>
+      <a href="https://wiki.ubc.ca/User:DeanGiustini">
+        Dean’s UBC Wiki
+      </a>
+    </div>
+
+  </div>
+</footer>
+
+<dialog id="site-search" aria-labelledby="search-heading">
+
+  <div class="dialog-top">
+    <h2 id="search-heading">Search this site</h2>
+    <button class="dialog-close"
+            type="button"
+            aria-label="Close search">×</button>
+  </div>
+
+  <label for="search-query" class="muted">
+    Find a topic or page
+  </label>
+
+  <input type="search"
+         id="search-query"
+         class="search-input"
+         placeholder="e.g. scoping review"
+         autocomplete="off">
+
+  <p id="search-status"
+     class="search-status"
+     role="status"></p>
+
+  <ul class="search-results" id="search-results"></ul>
+
+</dialog>
+
 </body>
 </html>
