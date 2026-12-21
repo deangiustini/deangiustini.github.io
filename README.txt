@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep all files together. For hosting, upload the contents of this folder to public_html. The graphic is a conceptual substitute; the original UBC Wiki JPEG was not available. To replace it, put the original JPEG in this folder and change the image src in index.html.

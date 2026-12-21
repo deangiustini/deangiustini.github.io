@@ -1,30 +1,130 @@
-<!doctype html>
-<html lang="en-CA">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Methods | SoS Searching</title>
-  <meta name="description" content="Search methods: sensitivity, specificity, precision, recall, search strategy evaluation and five-step documentation process.">
-  <meta name="theme-color" content="#102d4c">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/search.js" defer></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="index.html"><strong>SoS <span style="color:#927037">Searching</span></strong><span class="small">Dean Giustini · Health sciences librarian</span></a>
-    <nav class="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="search-services.html">Search services</a><a href="methods.html" aria-current="page">Methods</a><a href="ai-tools.html">AI tools</a><a href="about-dean.html">About Dean</a><a href="email.html">Email</a></nav>
-    <button class="search-toggle" id="search-toggle" aria-label="Search this website" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 4.5 4.5"/></svg></button>
-  </div>
-</header>
-<main id="main"><div class="page-header"><div class="container"><h1>Methods</h1><p>From research question to reproducible searching.</p></div></div>
-<div class="container page-body"><section class="section"><div class="prose"><h2>Sensitivity or specificity?</h2><p>Every project has specific requirements and methods for finding relevant evidence. The right balance depends on the question, the review’s purpose, available resources and the risk of missing key studies.</p><p>My approach makes retrieval priorities explicit through iterative testing and input from the review team.</p></div><div class="two-grid"><article class="info-box"><h3>Sensitivity</h3><p><strong>Prioritize recall.</strong></p><p>Retrieve as much relevant evidence as possible — often important for systematic and scoping reviews, where missing relevant studies can affect conclusions.</p></article><article class="info-box"><h3>Specificity</h3><p><strong>Reduce retrieval of irrelevant records.</strong></p><p>More focused searching can reduce screening burden, when appropriate for the research question. Specificity and precision describe different aspects of search performance.</p></article></div><div class="callout"><h3>Evaluating search performance</h3><p>Where suitable reference sets are available, we can assess sensitivity (recall) and precision. Formal measurement of specificity requires a defined set of non-relevant records. Evaluation may also include known-item testing, comparison of strategies and assessment of screening burden.</p></div></section><section class="section"><h2>My approach</h2><div class="prose"><p>Each conversation begins with the research question and the purpose of the search. Strategies are developed, tested, refined and documented with the project requirements in mind.</p></div><ol class="method-steps"><li><h3>Scope</h3><p>Clarify the question, review purpose, scope and search requirements.</p></li><li><h3>Prioritize</h3><p>Consider the appropriate balance of sensitivity and specificity.</p></li><li><h3>Develop</h3><p>Select sources and build database-specific search strategies.</p></li><li><h3>Evaluate</h3><p>Test strategies against known relevant records where available; refine as needed.</p></li><li><h3>Document</h3><p>Execute searches and provide transparent records of methods and results.</p></li></ol></section></div></main>
-<footer class="site-footer"><div class="container footer-inner">
-  <div><div class="footer-brand">SoS Searching</div><p>Dean Giustini, MLIS, MEd · Health sciences librarian</p><p>Evidence synthesis · Information retrieval · Responsible use of AI</p></div>
-  <div class="footer-links"><a href="mailto:dean.giustini@gmail.com">dean.giustini@gmail.com</a><a href="https://wiki.ubc.ca/User:DeanGiustini">Dean’s UBC Wiki</a></div>
-</div></footer>
-<dialog id="site-search" aria-labelledby="search-heading"><div class="dialog-top"><h2 id="search-heading">Search this site</h2><button class="dialog-close" type="button" aria-label="Close search">×</button></div><label for="search-query" class="muted">Find a topic or page</label><input type="search" id="search-query" class="search-input" placeholder="e.g. scoping review" autocomplete="off"><p id="search-status" class="search-status" role="status"></p><ul class="search-results" id="search-results"></ul></dialog>
-</body>
-</html>
+<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Methods | SoS Searching</title><link rel="stylesheet" href="style.css"></head><body><div class="site"><header id="Home" style="background:#042044;color:white;padding:24px;border-bottom:4px solid #D6B36A;">
+<div style="color:#D6B36A;letter-spacing:3px;font-size:12px;">
+EVIDENCE SYNTHESIS · INFORMATION RETRIEVAL
+</div>
+<div style="font-family:Georgia,serif;font-size:38px;line-height:1.15;margin:8px 0;color:white;">
+Sensitivity or Specificity (<span style="color:#D6B36A;">SoS</span>) Searching
+</div>
+<div style="color:#ADD8E6;margin:8px 0;">
+<i>A global, independent literature-search service led by an experienced health sciences librarian</i>
+</div>
+<div style="color:#D6B36A; font-size:14px;">
+DEAN GIUSTINI  |  Health sciences librarian<span style="color:#D6B36A; margin:0 12px;">|</span> <a href="mailto:dean.giustini@gmail.com"><span style="color:#D6B36A;">dean.giustini@gmail.com</span></a>
+</div>
+</header><nav style="background:#173B63;color:white;padding:10px 16px;border-bottom:2px solid #D6B36A;line-height:2;"><a href="index.html"><span style="color:white;font-weight:bold;">Home</span></a><a href="search-services.html"><span style="color:white;font-weight:bold;">Search services</span></a><a aria-current="page" href="methods.html"><span style="color:white;font-weight:bold;">Methods</span></a><a href="ai-tools.html"><span style="color:white;font-weight:bold;">AI Tools</span></a><a href="about-dean.html"><span style="color:white;font-weight:bold;">About Dean</span></a><a href="email.html"><span style="color:white;font-weight:bold;">Email</span></a></nav><main><div style="border:2px solid #173B63;margin-top:12px;background:#F0F5FA;color:#082142;">
+<div id="Methods" style="background:#173B63;color:#D6B36A;border-bottom:2px solid #D6B36A;padding:10px 16px;font-family:Georgia,serif;font-size:21px;">
+Methods
+</div>
+<div style="padding:16px;">
+<div style="font-family:Georgia,serif;font-size:18px;line-height:1.3;margin:0 0 10px;">
+<b>What Are Your Project's Specific Requirements? Sensitivity or Specificity?</b>
+</div>
+<ul>
+<li>Every project has specific requirements (and methods) for finding (all) relevant evidence.</li>
+<li>The right balance depends on your research question, the review's purpose, available resources, and the risk of missing key studies.</li>
+<li>Because each question requires different retrieval priorities, my approach makes these choices explicit by defining how the search will be developed and evaluated. I lead this process through iterative testing and getting input from the review team.</li>
+</ul>
+<div class="wiki-grid cards" style="width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;;--cols:2">
+<div class="tile" style="width:50.00%;background:#DCE8F3;color:#042044;border:1px solid #173B63;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#042044;">
+<b>Sensitivity</b>
+</div>
+<div style="margin:6px 0 10px;">
+<b>Prioritize recall.</b>
+</div>
+<div style="margin:6px 0 10px;">
+Retrieve / recall as much relevant evidence as possible; often important for systematic and scoping reviews, where missing relevant studies can affect the conclusions.
+</div>
+</div><div class="tile" style="width:50.00%;background:#DCE8F3;color:#042044;border:1px solid #173B63;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#042044;">
+<b>Specificity</b>
+</div>
+<div style="margin:6px 0 10px;">
+<b>Prioritize precision.</b>
+</div>
+<div style="margin:6px 0 10px;">
+Precise / focused retrieval reducing irrelevant records where appropriate; useful for targeted search approaches, certain rapid and time-sensitive reviews.
+</div>
+</div></div>
+<div style="background:#DCE8F3;border-left:3px solid #173B63;padding:5px 9px;font-weight:bold;margin:12px 0 6px;">
+Evaluating search performance
+</div>
+<div style="margin:6px 0 10px;">
+Where suitable reference sets are available, sensitivity and precision can be assessed. Formal measurement of specificity requires an appropriately defined set of relevant records. Evaluation may also include known-item testing, comparison of strategies and assessment of screening burden.
+</div>
+</div>
+</div><div style="border:2px solid #173B63;margin-top:12px;background:#F0F5FA;color:#082142;">
+<div id="Our_approach" style="background:#173B63;color:#D6B36A;border-bottom:2px solid #D6B36A;padding:10px 16px;font-family:Georgia,serif;font-size:21px;">
+My approach
+</div>
+<div style="background:#042044;color:white;padding:16px;">
+<div style="color:#D6B36A;">
+A TRANSPARENT PROCESS
+</div>
+<div style="font-family:Georgia,serif;font-size:18px;line-height:1.3;margin:0 0 10px;">
+<b>From research question to reproducible searching.</b>
+</div>
+<ul>
+<li>Each conversation with Dean begins with the research question and the purpose of the search. Strategies are developed, tested, refined and documented with the project requirements in mind.</li>
+</ul>
+<div class="wiki-grid cards" style="width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;;--cols:5">
+<div class="tile" style="width:20%;background:#DCE8F3;color:#082142;border:1px solid #173B63;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#173B63;">
+<b>STEP 1</b>
+</div>
+<div style="color:#173B63;margin:6px 0 10px;">
+<b>Scope</b>
+</div>
+<div style="margin:6px 0 10px;">
+Clarify the question, review purpose, scope and search requirements.
+</div>
+</div><div class="tile" style="width:20%;background:#D4E5EC;color:#082142;border:1px solid #24536B;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#24536B;">
+<b>STEP 2</b>
+</div>
+<div style="color:#24536B;margin:6px 0 10px;">
+<b>Prioritize</b>
+</div>
+<div style="margin:6px 0 10px;">
+Consider the appropriate balance of sensitivity and specificity.
+</div>
+</div><div class="tile" style="width:20%;background:#D4E7E4;color:#082142;border:1px solid #245C60;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#245C60;">
+<b>STEP 3</b>
+</div>
+<div style="color:#245C60;margin:6px 0 10px;">
+<b>Develop</b>
+</div>
+<div style="margin:6px 0 10px;">
+Select sources and build database-specific search strategies.
+</div>
+</div><div class="tile" style="width:20%;background:#DFE9D8;color:#082142;border:1px solid #405C43;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#405C43;">
+<b>STEP 4</b>
+</div>
+<div style="color:#405C43;margin:6px 0 10px;">
+<b>Evaluate</b>
+</div>
+<div style="margin:6px 0 10px;">
+Test strategies against known relevant records where available; refine as needed.
+</div>
+</div><div class="tile" style="width:20%;background:#F0E5CB;color:#082142;border:1px solid #725522;border-top:3px solid #D6B36A;padding:12px;vertical-align:top;">
+<div style="color:#725522;">
+<b>STEP 5</b>
+</div>
+<div style="color:#725522;margin:6px 0 10px;">
+<b>Document</b>
+</div>
+<div style="margin:6px 0 10px;">
+Execute searches and provide transparent records of methods and results.
+</div>
+</div></div>
+</div>
+</div></main><footer style="background:#042044;color:white;padding:16px;margin-top:12px;border-top:3px solid #D6B36A;">
+<div style="font-family:Georgia,serif;font-size:20px;color:#D6B36A;">
+SoS Searching
+</div>
+DEAN GIUSTINI INC.<div style="color:#ADD8E6;margin:8px 0;">
+<i>A global, independent literature-search service led by an experienced health sciences librarian</i>
+</div>
+</footer></div></body></html>
