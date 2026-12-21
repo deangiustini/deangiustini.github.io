@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Methods | SoS Searching</title>
+  <meta name="description" content="Search methods: sensitivity, specificity, precision, recall, search strategy evaluation and five-step documentation process.">
+  <meta name="theme-color" content="#102d4c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/search.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><strong>SoS <span style="color:#927037">Searching</span></strong><span class="small">Dean Giustini · Health sciences librarian</span></a>
+    <nav class="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="search-services.html">Search services</a><a href="methods.html" aria-current="page">Methods</a><a href="ai-tools.html">AI tools</a><a href="about-dean.html">About Dean</a><a href="email.html">Email</a></nav>
+    <button class="search-toggle" id="search-toggle" aria-label="Search this website" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 4.5 4.5"/></svg></button>
+  </div>
+</header>
+<main id="main"><div class="page-header"><div class="container"><h1>Methods</h1><p>From research question to reproducible searching.</p></div></div>
+<div class="container page-body"><section class="section"><div class="prose"><h2>Sensitivity or specificity?</h2><p>Every project has specific requirements and methods for finding relevant evidence. The right balance depends on the question, the review’s purpose, available resources and the risk of missing key studies.</p><p>My approach makes retrieval priorities explicit through iterative testing and input from the review team.</p></div><div class="two-grid"><article class="info-box"><h3>Sensitivity</h3><p><strong>Prioritize recall.</strong></p><p>Retrieve as much relevant evidence as possible — often important for systematic and scoping reviews, where missing relevant studies can affect conclusions.</p></article><article class="info-box"><h3>Specificity</h3><p><strong>Reduce retrieval of irrelevant records.</strong></p><p>More focused searching can reduce screening burden, when appropriate for the research question. Specificity and precision describe different aspects of search performance.</p></article></div><div class="callout"><h3>Evaluating search performance</h3><p>Where suitable reference sets are available, we can assess sensitivity (recall) and precision. Formal measurement of specificity requires a defined set of non-relevant records. Evaluation may also include known-item testing, comparison of strategies and assessment of screening burden.</p></div></section><section class="section"><h2>My approach</h2><div class="prose"><p>Each conversation begins with the research question and the purpose of the search. Strategies are developed, tested, refined and documented with the project requirements in mind.</p></div><ol class="method-steps"><li><h3>Scope</h3><p>Clarify the question, review purpose, scope and search requirements.</p></li><li><h3>Prioritize</h3><p>Consider the appropriate balance of sensitivity and specificity.</p></li><li><h3>Develop</h3><p>Select sources and build database-specific search strategies.</p></li><li><h3>Evaluate</h3><p>Test strategies against known relevant records where available; refine as needed.</p></li><li><h3>Document</h3><p>Execute searches and provide transparent records of methods and results.</p></li></ol></section></div></main>
+<footer class="site-footer"><div class="container footer-inner">
+  <div><div class="footer-brand">SoS Searching</div><p>Dean Giustini, MLIS, MEd · Health sciences librarian</p><p>Evidence synthesis · Information retrieval · Responsible use of AI</p></div>
+  <div class="footer-links"><a href="mailto:dean.giustini@gmail.com">dean.giustini@gmail.com</a><a href="https://wiki.ubc.ca/User:DeanGiustini">Dean’s UBC Wiki</a></div>
+</div></footer>
+<dialog id="site-search" aria-labelledby="search-heading"><div class="dialog-top"><h2 id="search-heading">Search this site</h2><button class="dialog-close" type="button" aria-label="Close search">×</button></div><label for="search-query" class="muted">Find a topic or page</label><input type="search" id="search-query" class="search-input" placeholder="e.g. scoping review" autocomplete="off"><p id="search-status" class="search-status" role="status"></p><ul class="search-results" id="search-results"></ul></dialog>
+</body>
+</html>
